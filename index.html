@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For my Friend...</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+    <div class="grain"></div>
+  </div>
+
+  <main class="wrap">
+    <section class="panel active" id="intro">
+      <p class="kicker">For my friend...</p>
+      <h1>Quise decirte esto con calma...</h1>
+      <p class="lead">
+        No para explicarme de más, sino para hablarte con la verdad que sí te debo.
+      </p>
+      <button class="btn" id="startBtn">Comenzar a leer</button>
+    </section>
+
+    <section class="panel hidden" id="message-container">
+      <p id="dynamic-text" class="fade-text"></p>
+      <div class="progress-bar"><div class="progress" id="progress"></div></div>
+      <button class="btn hidden" id="nextBtn">Siguiente</button>
+    </section>
+
+    <section class="panel hidden" id="closing">
+      <div class="heart-container">
+        <div class="heart"></div>
+      </div>
+      <p class="closing-phrase">
+        Y si alguna vez vuelves a mirarme, ojalá ya no veas a alguien que te falló, 
+        sino a alguien que aprendió lo que no debe volver a perder...
+      </p>
+    </section>
+
+    <audio id="music" loop preload="auto">
+      <source src="sad.mp3" type="audio/mpeg" />
+    </audio>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
